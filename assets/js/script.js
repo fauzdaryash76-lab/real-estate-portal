@@ -1,0 +1,1 @@
+console.log("RealEstateHub loaded successfully.");
